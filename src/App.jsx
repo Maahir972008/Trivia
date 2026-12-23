@@ -382,8 +382,8 @@ function App() {
     <main className="app-shell">
       <header className="topbar">
         <a className="brand" href="#" onClick={(event) => { event.preventDefault(); setTab('play'); }}>
-          <span className="brand-mark" aria-hidden="true">q.</span>
-          <span>quiz<span className="brand-light">club</span></span>
+          <span className="brand-mark" aria-hidden="true">M.</span>
+          <span>Maahir <span className="brand-light">Trivia</span></span>
         </a>
         <nav className="tabs" aria-label="Main navigation">
           <button className={tab === 'play' ? 'tab active' : 'tab'} onClick={() => setTab('play')}>Play</button>
@@ -543,7 +543,7 @@ function App() {
 
       <footer className="footer">
         <span>MADE FOR THE JOY OF KNOWING</span>
-        <span className="footer-mark">QUIZ CLUB <i>®</i></span>
+        <span className="footer-mark">MAAHIR TRIVIA <i>®</i></span>
         <span>ONE QUESTION AT A TIME <b>✳</b></span>
       </footer>
     </main>
