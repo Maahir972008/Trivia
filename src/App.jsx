@@ -389,7 +389,7 @@ function App() {
           <button className={tab === 'play' ? 'tab active' : 'tab'} onClick={() => setTab('play')}>Play</button>
           <button className={tab === 'settings' ? 'tab active' : 'tab'} onClick={() => setTab('settings')}>Setup <span className="tab-dot" /></button>
         </nav>
-        <div className="topbar-note"><span className="online-dot" /> YOUR DAILY BRAIN BREAK</div>
+        <div className="topbar-note"><span className="online-dot" /> LEARN • PLAY • GROW</div>
       </header>
 
       <section className="content">
@@ -447,18 +447,13 @@ function App() {
                 <div className="welcome-panel">
                   <div className="welcome-copy">
                     <h1>Ready to<br />get <span>curious?</span></h1>
-                    <p>Big questions. Tiny time limits. Absolutely no awkward small talk.</p>
+                    <p>Explore everyday chemistry and biology with quick, friendly questions.</p>
                     <button className="primary-button" onClick={startQuiz}>
                       Let’s play <span aria-hidden="true">↗</span>
                     </button>
                   </div>
                   <div className="welcome-art" aria-hidden="true">
-                    <span className="art-spark spark-one">✳</span>
-                    <span className="art-orbit orbit-one" />
-                    <span className="art-orbit orbit-two" />
-                    <span className="art-card"><span>Q</span><b>?</b></span>
-                    <span className="art-spark spark-two">✦</span>
-                    <span className="art-caption">THINK<br />FAST!</span>
+                    <img className="science-illustration" src="/education-science.svg" alt="" />
                   </div>
                   <div className="round-note"><span className="round-note-icon">↗</span><span>YOUR NEXT ROUND<br /><strong>{questionCount} QUESTIONS · {secondsPerQuestion}s EACH</strong></span></div>
                 </div>
@@ -527,8 +522,8 @@ function App() {
               <div className="side-card streak-card">
                 <span className="side-icon streak-icon" aria-hidden="true">✳</span>
                 <p className="eyebrow">THE FUN PART</p>
-                <h3>Curiosity<br />looks good on you.</h3>
-                <p>Play at your pace. Learn a random new thing. Repeat tomorrow.</p>
+                <h3>Science is<br />all around you.</h3>
+                <p>Discover how chemistry and biology explain the world in your everyday life.</p>
                 <div className="streak-decoration" aria-hidden="true">✦ <span>✳</span> ✦</div>
               </div>
               <div className="side-card tip-card">

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="title description">
+  <title id="title">Educational science illustration</title>
+  <desc id="description">A colorful flask, DNA strand, leaf, atom, and chemistry bubbles.</desc>
+  <defs>
+    <linearGradient id="flask" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39b978"/>
+      <stop offset="1" stop-color="#19734a"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f36a72"/>
+      <stop offset="1" stop-color="#d9363e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0f4d35" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <path d="M24 324C98 255 173 280 226 213c51-64 130-46 269-133v340H24Z" fill="#dcefe4"/>
+  <circle cx="406" cy="82" r="42" fill="#fff3cf"/>
+  <circle cx="55" cy="115" r="21" fill="#f9d5d7"/>
+  <g filter="url(#shadow)">
+    <path d="M186 80h78v28l-12 11v78c0 37-31 67-68 67s-68-30-68-67v-78l-12-11V80h82Z" fill="#fff" stroke="#19734a" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M118 171c35-14 68 18 105-2 22-12 42-8 61 1v27c0 37-31 67-68 67s-68-30-68-67Z" fill="url(#flask)"/>
+    <path d="M139 192c26-11 50 11 75-2 21-11 43-8 64 1" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".72"/>
+    <circle cx="158" cy="218" r="10" fill="#fff3cf"/>
+    <circle cx="199" cy="235" r="8" fill="#f36a72"/>
+    <circle cx="238" cy="213" r="12" fill="#fff"/>
+    <path d="M194 80h56" stroke="#d9363e" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(330 172) rotate(8)" filter="url(#shadow)">
+    <path d="M0 0c96-8 109 110 19 119-57 6-77-50-35-72 35-18 73 14 59 48" fill="none" stroke="#d9363e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M15 9c48 23 71 53 86 91M18 118c38-31 64-59 82-92" fill="none" stroke="#19734a" stroke-width="7" stroke-linecap="round"/>
+    <g fill="#fff3cf" stroke="#0f4d35" stroke-width="4">
+      <circle cx="15" cy="9" r="10"/><circle cx="101" cy="100" r="10"/>
+      <circle cx="18" cy="118" r="10"/><circle cx="100" cy="26" r="10"/>
+    </g>
+  </g>
+  <g transform="translate(84 40) rotate(-12)" filter="url(#shadow)">
+    <path d="M35 135C3 104 2 52 39 26c34-24 82-8 96 24 17 38-16 77-55 91Z" fill="url(#red)" stroke="#fff" stroke-width="6"/>
+    <path d="M31 130c34-37 65-61 94-83M66 95l-6-34M88 73l30 4" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(385 302)" filter="url(#shadow)">
+    <circle r="48" fill="#fff" stroke="#19734a" stroke-width="7"/>
+    <ellipse rx="48" ry="17" fill="none" stroke="#d9363e" stroke-width="6"/>
+    <ellipse rx="48" ry="17" fill="none" stroke="#d9363e" stroke-width="6" transform="rotate(60)"/>
+    <ellipse rx="48" ry="17" fill="none" stroke="#d9363e" stroke-width="6" transform="rotate(-60)"/>
+    <circle r="9" fill="#19734a"/>
+  </g>
+  <g fill="#19734a">
+    <circle cx="66" cy="326" r="10"/>
+    <circle cx="94" cy="349" r="6"/>
+    <circle cx="455" cy="205" r="8"/>
+  </g>
+  <g fill="#d9363e">
+    <circle cx="285" cy="64" r="8"/>
+    <circle cx="308" cy="84" r="5"/>
+  </g>
+  <path d="M46 395h426" stroke="#19734a" stroke-width="5" stroke-linecap="round" opacity=".25"/>
+</svg>
